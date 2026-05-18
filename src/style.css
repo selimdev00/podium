@@ -31,7 +31,7 @@ a {
 }
 
 body {
-  min-height: 100vh;
+  min-height: max(100svh, 812px);
   position: relative;
 }
 
