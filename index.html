@@ -3,47 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#000000" />
-    <title>Podium</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#e9ded4" />
+    <title>Клуб четырех коней</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Golos+Text:wght@400;500;700&display=swap"
+    />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <main id="app">
-      <section id="hero" class="section section--hero">
-        <h1>podium</h1>
-        <p>Yandex Crowd test landing - scaffold ready.</p>
-        <nav class="hero__nav">
-          <a href="#marquee" class="btn">marquee</a>
-          <a href="#stages" class="btn">stages</a>
-          <a href="#people" class="btn">people</a>
-        </nav>
-      </section>
+    <header class="site-header">
+      <a href="#top" class="logo" aria-label="Клуб четырех коней">
+        <span class="logo__pieces" aria-hidden="true">
+          <img src="/figma/logo-piece.svg" alt="" />
+          <img src="/figma/logo-piece.svg" alt="" />
+          <img src="/figma/logo-piece.svg" alt="" />
+          <img src="/figma/logo-piece.svg" alt="" />
+        </span>
+        <span class="logo__text">Клуб<br />четырех коней</span>
+      </a>
+    </header>
 
-      <section id="marquee" class="section section--marquee">
-        <div class="marquee">
-          <div class="marquee__track">
-            <span>placeholder marquee item 1</span>
-            <span>placeholder marquee item 2</span>
-            <span>placeholder marquee item 3</span>
-          </div>
-        </div>
-      </section>
+    <main id="top" class="hero">
+      <h1 class="hero__title">
+        <span class="hero__title__line hero__title__line--1">Превратите <span class="hero__title__kern">у</span>ездный город</span>
+        <span class="hero__title__line hero__title__line--2">в столицу</span>
+        <span class="hero__title__line hero__title__line--3">земного шара</span>
+      </h1>
 
-      <section id="stages" class="section">
-        <h2>stages</h2>
-        <div id="stages-carousel" class="carousel carousel--manual">
-          <p>stages carousel placeholder (manual, NOT looped)</p>
-        </div>
-      </section>
+      <p class="hero__lede">
+        Оплатите взнос на телеграммы для организации Международного васюкинского турнира по шахматам
+      </p>
 
-      <section id="people" class="section">
-        <h2>people</h2>
-        <div id="people-carousel" class="carousel carousel--auto">
-          <p>people carousel placeholder (looped, autoplay 4s)</p>
-        </div>
-      </section>
+      <div class="hero__cta">
+        <a href="#support" class="btn btn--primary">Поддержать шахматную мысль</a>
+        <a href="#about" class="btn btn--secondary">Подробнее о турнире</a>
+      </div>
     </main>
+
+    <aside class="marquee" aria-label="Лозунги">
+      <div class="marquee__track">
+        <span class="marquee__item">Дело помощи утопающим - дело рук самих утопающих!</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item">Шахматы двигают вперёд не только культуру, но и экономику!</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item">Лёд тронулся, господа присяжные заседатели!</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item" aria-hidden="true">Дело помощи утопающим - дело рук самих утопающих!</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item" aria-hidden="true">Шахматы двигают вперёд не только культуру, но и экономику!</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item" aria-hidden="true">Лёд тронулся, господа присяжные заседатели!</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+      </div>
+    </aside>
 
     <script type="module" src="/src/main.js"></script>
   </body>
