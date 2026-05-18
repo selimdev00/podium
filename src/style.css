@@ -92,27 +92,39 @@ body {
 
 .hero__title__line {
   position: absolute;
-  left: 0;
   margin: 0;
   display: block;
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  line-height: 110%;
+  color: #313131;
+  text-transform: uppercase;
+  font-feature-settings: 'pnum' on, 'lnum' on;
 }
 
 .hero__title__line--1 {
   top: 0;
+  left: 0;
   width: 335px;
-  text-align: left;
+  height: 80px;
 }
 
 .hero__title__line--2 {
   top: 80px;
-  width: 279.25px;
+  left: 63.25px;
+  width: 216px;
+  height: 40px;
   text-align: right;
   white-space: nowrap;
 }
 
 .hero__title__line--3 {
   top: 120px;
+  left: 0;
   width: 335px;
+  height: 40px;
   text-align: right;
 }
 
