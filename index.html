@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <title>Podium</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section id="hero" class="section section--hero">
+        <h1>podium</h1>
+        <p>Yandex Crowd test landing - scaffold ready.</p>
+        <nav class="hero__nav">
+          <a href="#marquee" class="btn">marquee</a>
+          <a href="#stages" class="btn">stages</a>
+          <a href="#people" class="btn">people</a>
+        </nav>
+      </section>
+
+      <section id="marquee" class="section section--marquee">
+        <div class="marquee">
+          <div class="marquee__track">
+            <span>placeholder marquee item 1</span>
+            <span>placeholder marquee item 2</span>
+            <span>placeholder marquee item 3</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="stages" class="section">
+        <h2>stages</h2>
+        <div id="stages-carousel" class="carousel carousel--manual">
+          <p>stages carousel placeholder (manual, NOT looped)</p>
+        </div>
+      </section>
+
+      <section id="people" class="section">
+        <h2>people</h2>
+        <div id="people-carousel" class="carousel carousel--auto">
+          <p>people carousel placeholder (looped, autoplay 4s)</p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
