@@ -368,14 +368,21 @@ body {
   margin-top: 0;
 }
 
+.lecture__amount {
+  font-weight: 500;
+  color: var(--fg);
+}
+
 .lecture__amount + .lecture__amount {
   margin-left: 10px;
 }
 
 .lecture__amount--struck {
+  font-weight: 500;
+  color: var(--fg);
   text-decoration: line-through;
-  color: #9a9a9a;
-  font-weight: 400;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
 }
 
 .lecture__footer {
