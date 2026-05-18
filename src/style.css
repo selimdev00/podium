@@ -120,7 +120,6 @@ body {
   display: block;
   font-size: 36px;
   line-height: 1.1;
-  text-box: trim-both cap alphabetic;
 }
 
 .hero__title__line--1 {
@@ -158,7 +157,6 @@ body {
   line-height: 23px;
   color: var(--fg);
   font-feature-settings: 'pnum' on, 'lnum' on;
-  text-box: trim-both cap alphabetic;
 }
 
 .hero__cta {
