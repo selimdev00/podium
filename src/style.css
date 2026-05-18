@@ -284,6 +284,7 @@ body {
   padding: 48px 20px 0;
   max-width: 375px;
   margin: 0 auto;
+  background: #ffffff;
   font-feature-settings: 'lnum' 1, 'pnum' 1;
 }
 
