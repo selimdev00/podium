@@ -35,20 +35,38 @@ body {
   position: relative;
 }
 
+/* ---- background illustration (Figma node 2-940) ---- */
+.illustration {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 375px;
+  height: 812px;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
 /* ---- header / logo ---- */
 .site-header {
   padding: 18px 20px 0;
+  position: relative;
+  z-index: 2;
 }
 
 .logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
+  position: relative;
+  display: block;
+  width: 213px;
   height: 32px;
 }
 
 .logo__pieces {
-  display: inline-flex;
+  position: absolute;
+  top: 2px;
+  left: 0;
+  display: flex;
   gap: 1.5px;
 }
 
@@ -59,13 +77,18 @@ body {
 }
 
 .logo__text {
+  position: absolute;
+  top: 0;
+  left: 85px;
+  margin: 0;
   font-family: 'Golos Text', sans-serif;
   font-weight: 700;
   font-size: 14.418px;
   line-height: 1.08;
   color: #595653;
   text-transform: uppercase;
-  margin-left: 4px;
+  white-space: nowrap;
+  font-feature-settings: 'lnum' 1, 'pnum' 1;
 }
 
 /* ---- hero ---- */
@@ -190,6 +213,7 @@ body {
   background: var(--accent);
   overflow: hidden;
   padding: 10px 0;
+  z-index: 2;
 }
 
 .marquee__track {
