@@ -16,6 +16,7 @@
   <body>
     <div class="stage">
     <img class="illustration" src="/figma/illustration.png" alt="" aria-hidden="true" />
+    <img class="hero__pawn" src="/figma/hero-pawn.png" alt="" aria-hidden="true" />
     <header class="site-header">
       <a href="#top" class="logo" aria-label="Клуб четырех коней">
         <span class="logo__pieces" aria-hidden="true">
@@ -36,16 +37,16 @@
       </h1>
 
       <p class="hero__lede">
-        Оплатите взнос на телеграммы для<br />организации Международного<br />васюкинского турнира по шахматам
+        Оплатите взнос на телеграммы для <br class="m-br" />организации Международного <br class="m-br" />васюкинского турнира по шахматам
       </p>
 
       <div class="hero__cta">
-        <a href="#support" class="btn btn--primary">Поддержать шахматную мысль</a>
-        <a href="#about" class="btn btn--secondary">Подробнее о турнире</a>
+        <a href="#support" class="btn btn--primary">Поддержать <br class="btn-brk" />шахматную мысль</a>
+        <a href="#about" class="btn btn--secondary">Подробнее <br class="btn-brk" />о турнире</a>
       </div>
     </main>
 
-    <aside class="marquee" aria-label="Лозунги">
+    <aside class="marquee marquee--hero" aria-label="Лозунги">
       <div class="marquee__track">
         <span class="marquee__item">Дело помощи утопающим - дело рук самих утопающих!</span>
         <span class="marquee__dot" aria-hidden="true"></span>
@@ -64,26 +65,29 @@
     </div>
 
     <section id="support" class="lecture" aria-labelledby="lecture-headline">
-      <h2 id="lecture-headline" class="lecture__headline">Чтобы поддержать Международный васюкинский турнир</h2>
+      <div class="lecture__band lecture__band--a">
+        <h2 id="lecture-headline" class="lecture__headline lecture__headline--h1">Чтобы поддержать Международный васюкинский турнир</h2>
 
-      <figure class="lecture__photo" aria-hidden="true">
-        <img src="/figma/lecture-photo.png" alt="" />
-      </figure>
+        <figure class="lecture__photo" aria-hidden="true">
+          <img src="/figma/lecture-photo.png" alt="" />
+        </figure>
 
-      <h2 class="lecture__headline">
-        <span>посетите лекцию на тему:&nbsp;</span>
-        <span class="lecture__headline--accent">«Плодотворная дебютная идея»</span>
-      </h2>
+        <h2 class="lecture__headline lecture__headline--h2">
+          <span>посетите лекцию на тему:&nbsp;</span>
+          <span class="lecture__headline--accent">«Плодотворная дебютная идея»</span>
+        </h2>
+      </div>
 
-      <figure class="lecture__illustration" aria-hidden="true">
-        <img src="/figma/lecture-illustration.png?v=2" alt="" />
-      </figure>
+      <div class="lecture__band lecture__band--b">
+        <figure class="lecture__illustration" aria-hidden="true">
+          <img src="/figma/lecture-illustration.png?v=2" alt="" />
+        </figure>
 
-      <h2 class="lecture__headline">
-        <span>и Сеанс </span><span class="lecture__headline--accent">одновременной игры в шахматы на 160 досках</span><span> гроссмейстера О. Бендера</span>
-      </h2>
+        <h2 class="lecture__headline lecture__headline--h3">
+          <span>и Сеанс </span><span class="lecture__headline--accent">одновременной игры в шахматы на 160 досках</span><span> гроссмейстера О. Бендера</span>
+        </h2>
 
-      <dl class="lecture__details">
+        <dl class="lecture__details">
         <div class="lecture__row lecture__row--stacked">
           <dt>Место проведения:</dt>
           <dd>Клуб «Картонажник»</dd>
@@ -112,7 +116,184 @@
       <p class="lecture__footer">
         По всем вопросам обращаться в администрацию к К. Михельсону
       </p>
+      </div>
     </section>
+
+    <section class="stages" aria-labelledby="stages-title">
+      <h2 id="stages-title" class="stages__title">Этапы преображения Васюков</h2>
+      <p class="stages__subtitle">Будущие источники обогащения васюкинцев</p>
+
+      <div class="stages__carousel">
+        <img
+          class="stages__plane"
+          src="/figma/carousel-plane.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="stages__viewport">
+          <ul class="stages__track" id="stagesTrack">
+            <li class="card">
+              <span class="card__bg" aria-hidden="true"></span>
+              <ol class="card__steps">
+                <li class="card__step card__step--t62">
+                  <span class="card__num">1</span>
+                  <p class="card__text">Строительство железнодорожной магистрали Москва-Васюки</p>
+                </li>
+                <li class="card__step card__step--t178">
+                  <span class="card__num">2</span>
+                  <p class="card__text">Открытие фешенебельной гостиницы «Проходная пешка» и других небоскрёбов</p>
+                </li>
+              </ol>
+            </li>
+            <li class="card">
+              <span class="card__bg" aria-hidden="true"></span>
+              <ol class="card__steps">
+                <li class="card__step card__step--t62">
+                  <span class="card__num">3</span>
+                  <p class="card__text">Поднятие сельского хозяйства в радиусе на тысячу километров: производство овощей, фруктов, икры, шоколадных конфет</p>
+                </li>
+              </ol>
+            </li>
+            <li class="card">
+              <span class="card__bg" aria-hidden="true"></span>
+              <ol class="card__steps">
+                <li class="card__step card__step--t62">
+                  <span class="card__num">4</span>
+                  <p class="card__text">Строительство дворца для турнира</p>
+                </li>
+                <li class="card__step card__step--t134">
+                  <span class="card__num">5</span>
+                  <p class="card__text">Размещение гаражей для гостевого автотранспорта</p>
+                </li>
+              </ol>
+            </li>
+            <li class="card">
+              <span class="card__bg" aria-hidden="true"></span>
+              <ol class="card__steps">
+                <li class="card__step card__step--t62">
+                  <span class="card__num">6</span>
+                  <p class="card__text">Постройка сверхмощной радиостанции для передачи всему миру сенсационных результатов</p>
+                </li>
+              </ol>
+            </li>
+            <li class="card">
+              <span class="card__bg" aria-hidden="true"></span>
+              <ol class="card__steps">
+                <li class="card__step card__step--t62">
+                  <span class="card__num">7</span>
+                  <p class="card__text">Создание аэропорта «Большие Васюки» с регулярным отправлением почтовых самолётов и дирижаблей во все концы света, включая Лос-Анжелос и Мельбурн</p>
+                </li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stages__nav">
+        <button class="stages__arrow stages__arrow--prev" type="button" aria-label="Предыдущий этап">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="stages__dots" role="tablist" aria-label="Этапы">
+          <button class="stages__dot" type="button" aria-label="Этап 1"></button>
+          <button class="stages__dot" type="button" aria-label="Этап 2"></button>
+          <button class="stages__dot" type="button" aria-label="Этап 3"></button>
+          <button class="stages__dot" type="button" aria-label="Этап 4"></button>
+          <button class="stages__dot" type="button" aria-label="Этап 5"></button>
+        </div>
+        <button class="stages__arrow stages__arrow--next" type="button" aria-label="Следующий этап">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <section class="people" aria-labelledby="people-title">
+      <h2 id="people-title" class="people__title">Участники турнира</h2>
+
+      <div class="people__viewport">
+        <ul class="people__track" id="peopleTrack">
+          <li class="person">
+            <div class="person__photo">
+              <img src="/figma/participant-1.svg" alt="Хозе-Рауль Капабланка" />
+            </div>
+            <h3 class="person__name">Хозе-Рауль Капабланка</h3>
+            <p class="person__role">Чемпион мира по шахматам</p>
+            <a class="person__more" href="#">Подробнее</a>
+          </li>
+          <li class="person">
+            <div class="person__photo">
+              <img src="/figma/participant-2.svg" alt="Эммануил Ласкер" />
+            </div>
+            <h3 class="person__name">Эммануил Ласкер</h3>
+            <p class="person__role">Чемпион мира по шахматам</p>
+            <a class="person__more" href="#">Подробнее</a>
+          </li>
+          <li class="person">
+            <div class="person__photo">
+              <img src="/figma/participant-3.svg" alt="Александр Алехин" />
+            </div>
+            <h3 class="person__name">Александр Алехин</h3>
+            <p class="person__role">Чемпион мира по шахматам</p>
+            <a class="person__more" href="#">Подробнее</a>
+          </li>
+          <li class="person">
+            <div class="person__photo">
+              <img src="/figma/participant-4.svg" alt="Арон Нимцович" />
+            </div>
+            <h3 class="person__name">Арон Нимцович</h3>
+            <p class="person__role">Чемпион мира по шахматам</p>
+            <a class="person__more" href="#">Подробнее</a>
+          </li>
+          <li class="person">
+            <div class="person__photo">
+              <img src="/figma/participant-5.svg" alt="Рихард Рети" />
+            </div>
+            <h3 class="person__name">Рихард Рети</h3>
+            <p class="person__role">Чемпион мира по шахматам</p>
+            <a class="person__more" href="#">Подробнее</a>
+          </li>
+          <li class="person">
+            <div class="person__photo">
+              <img src="/figma/participant-6.svg" alt="Остап Бендер" />
+            </div>
+            <h3 class="person__name">Остап Бендер</h3>
+            <p class="person__role">Гроссмейстер</p>
+            <a class="person__more" href="#">Подробнее</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="people__nav">
+        <button class="people__arrow people__arrow--prev" type="button" aria-label="Предыдущий участник">
+          <img src="/figma/nav-arrow.svg" alt="" />
+        </button>
+        <div class="people__counter"><span id="peopleCur">1</span><span class="people__counter-rest"> / 6</span></div>
+        <button class="people__arrow people__arrow--next" type="button" aria-label="Следующий участник">
+          <img src="/figma/nav-arrow.svg" alt="" />
+        </button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="marquee" aria-label="Лозунги">
+        <div class="marquee__track">
+          <span class="marquee__item">Дело помощи утопающим - дело рук самих утопающих!</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">Шахматы двигают вперёд не только культуру, но и экономику!</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">Лёд тронулся, господа присяжные заседатели!</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item" aria-hidden="true">Дело помощи утопающим - дело рук самих утопающих!</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item" aria-hidden="true">Шахматы двигают вперёд не только культуру, но и экономику!</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item" aria-hidden="true">Лёд тронулся, господа присяжные заседатели!</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+        </div>
+      </div>
+      <p class="footer__disclaimer">
+        Все персонажи, события и цитаты являются вымышленными и не принадлежат создателям сайта. С подробностями можно познакомиться в главе XXXIV романа Ильи Ильфа и Евгения Петрова «Двенадцать стульев».
+      </p>
+    </footer>
 
     <script type="module" src="/src/main.js"></script>
   </body>
