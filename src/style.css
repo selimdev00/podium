@@ -612,18 +612,28 @@ body {
 }
 
 .stages__dot {
-  width: 10px;
-  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
   padding: 0;
   border: 0;
-  border-radius: 50%;
-  background: #d9d9d9;
+  background: transparent;
   cursor: pointer;
-  transition: background 0.2s ease;
   -webkit-tap-highlight-color: transparent;
 }
 
-.stages__dot.is-active {
+.stages__dot::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d9d9d9;
+  transition: background 0.2s ease;
+}
+
+.stages__dot.is-active::before {
   background: var(--fg);
 }
 
